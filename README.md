@@ -1,2 +1,3 @@
-Задача: предсказать скорый отказ HDD и SSD накопителей на основе параметров SMART (https://ru.wikipedia.org/wiki/S.M.A.R.T.).
+Задача: предсказать скорый отказ HDD и SSD накопителей на основе параметров SMART (https://ru.wikipedia.org/wiki/S.M.A.R.T.). Каждый параметр SMART отвечает за ту или иную характеристику накопителя (температура, общее время работы, количество ошибок памяти и т. п.).
+
 Датасет для задач классификации и регресси взят с сайта backblaze: https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data.
